@@ -1,0 +1,4 @@
+models/base_model/base.safetensors
+models/base_model_diffusers/
+models/pixar-sdxl-lora/PixarXL.safetensors
+venv
